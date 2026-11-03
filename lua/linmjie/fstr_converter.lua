@@ -58,7 +58,6 @@ M.fstr_to_concatenatable_strlist = function(fstr)
 
 		if literal ~= "" then
 			table.insert(ret, '"' .. literal .. '"')
-            print("literal read: ", literal)
 		end
 
 		local inner = string.sub(placeholder, 2, -2)
