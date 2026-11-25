@@ -49,6 +49,16 @@ require("lazy").setup({
 			end,
 		},
 		{
+			"chaserensberger/christmas.nvim",
+			name = "christmas",
+			lazy = false,
+		},
+		{
+			"marcussimonsen/let-it-snow.nvim",
+			cmd = "LetItSnow", -- Wait with loading until command is run
+			opts = {},
+		},
+		{
 			"nvim-telescope/telescope.nvim",
 			tag = "v0.1.9",
 			dependencies = { "nvim-lua/plenary.nvim" },
@@ -364,4 +374,4 @@ require("lazy").setup({
 
 require("catppuccin").setup()
 require("lualine").setup()
-vim.cmd.colorscheme("witchesbrew")
+vim.cmd.colorscheme("christmas")
