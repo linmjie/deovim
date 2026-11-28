@@ -26,6 +26,9 @@ local get_run_command = function(file)
         flag = flag .. ' '
     end
     local opt = ''
+    if filetype == 'go' then
+        return 'go run .'
+    end
     if needs_run_binary[filetype] then
         opt = ' && ./a.out'
     end
